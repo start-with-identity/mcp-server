@@ -1,0 +1,21 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.startwithidentity/identity-knowledge",
+  "title": "Start with Identity",
+  "description": "Free, read-only IAM knowledge: glossary, standards, identity CVEs, breaches, vendors. Cited URLs.",
+  "version": "1.0.0",
+  "websiteUrl": "https://startwithidentity.com/mcp-server/",
+  "icons": [
+    {
+      "src": "https://startwithidentity.com/icon-192.png",
+      "mimeType": "image/png",
+      "sizes": ["192x192"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://startwithidentity.com/mcp"
+    }
+  ]
+}

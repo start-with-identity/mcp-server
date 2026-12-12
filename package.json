@@ -1,0 +1,15 @@
+{
+  "name": "start-with-identity-mcp-server",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Public, read-only MCP server for Start with Identity: identity glossary, standards, CVEs, breaches, vendors and news with citable URLs.",
+  "license": "MIT",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "^4"
+  }
+}
