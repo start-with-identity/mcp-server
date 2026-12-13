@@ -103,7 +103,8 @@ Breach Database) are CC BY 4.0.
 ## Limits
 
 Free and best-effort. Responses are capped in size and results per call, and requests are
-rate limited per IP. Please do not use it to enumerate or copy the site.
+rate limited per IP (hosted endpoint: 10 requests per 10 seconds; faster bursts get HTTP 429
+with Retry-After). Please do not use it to enumerate or copy the site.
 
 ## Self-hosting
 
