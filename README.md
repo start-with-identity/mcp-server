@@ -10,6 +10,8 @@ where it came from and you can read the full page.
 
 **Hosted endpoint:** `https://startwithidentity.com/mcp` (Streamable HTTP, no sign-in)
 
+[![Start with Identity MCP server on Glama](https://glama.ai/mcp/servers/start-with-identity/mcp-server/badge)](https://glama.ai/mcp/servers/start-with-identity/mcp-server)
+
 [![Add to Cursor](https://cursor.com/deeplink/mcp-install-dark.svg)](https://cursor.com/en/install-mcp?name=start-with-identity&config=eyJ1cmwiOiJodHRwczovL3N0YXJ0d2l0aGlkZW50aXR5LmNvbS9tY3AifQ==)
 [![Install in VS Code](https://img.shields.io/badge/VS_Code-Install_MCP_server-0098FF?logo=visualstudiocode&logoColor=white)](https://vscode.dev/redirect/mcp/install?name=start-with-identity&config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fstartwithidentity.com%2Fmcp%22%7D)
 [![Install in VS Code Insiders](https://img.shields.io/badge/VS_Code_Insiders-Install_MCP_server-24bfa5?logo=visualstudiocode&logoColor=white)](https://insiders.vscode.dev/redirect/mcp/install?name=start-with-identity&config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fstartwithidentity.com%2Fmcp%22%7D&quality=insiders)
@@ -17,6 +19,12 @@ where it came from and you can read the full page.
 **Quick start:** copy `https://startwithidentity.com/mcp`, paste it into your AI app's
 "Add MCP server" or "Add custom connector" screen, choose HTTP, leave authentication empty.
 No account, no API key, nothing to install.
+
+## Try it on Glama
+
+The server is listed on [Glama](https://glama.ai/mcp/servers/start-with-identity/mcp-server).
+There you can browse its tools, check its quality score, and test it online with the
+[MCP Inspector](https://glama.ai/mcp/inspector) before adding it to your own client.
 
 ## What it knows
 
