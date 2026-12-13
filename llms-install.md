@@ -41,4 +41,4 @@ curl -s https://startwithidentity.com/mcp -H 'Content-Type: application/json' \
   -d '{"jsonrpc":"2.0","id":1,"method":"tools/list"}'
 ```
 
-Self-hosting (optional, for developers): see the "Self-host" section of README.md.
+Self-hosting (optional, for developers): see the "Self-hosting" section of README.md.
