@@ -3,7 +3,7 @@
   "name": "com.startwithidentity/identity-knowledge",
   "title": "Start with Identity",
   "description": "Free, read-only IAM knowledge: glossary, standards, identity CVEs, breaches, vendors. Cited URLs.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://startwithidentity.com/mcp-server/",
   "icons": [
     {

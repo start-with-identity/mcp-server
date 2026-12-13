@@ -22,7 +22,7 @@ export const DOCS_URL = `${SITE}/mcp-server/`;
 export const SERVER_INFO = {
   name: 'start-with-identity',
   title: 'Start with Identity',
-  version: '1.0.0',
+  version: '1.0.1',
   description:
     'Free, read-only identity and access management knowledge from Start with Identity: glossary, standards, identity CVEs, the Identity Breach Database, vendor profiles and news, every answer with a citable startwithidentity.com URL.',
   websiteUrl: DOCS_URL,
@@ -411,7 +411,7 @@ async function searchKnowledge({ query, type, limit }, load) {
     title: item.title,
     url: abs(item.url),
     type: item.type || 'Page',
-    snippet: clip([item.excerpt, item.terms].filter((x) => x && String(x).length > 12).join(' '), 240),
+    snippet: clip(item.excerpt, 240),
   }));
   const lines = [`${results.length} result${results.length === 1 ? '' : 's'} for "${query}" from Start with Identity, most relevant first:`, ''];
   results.forEach((r, i) => lines.push(`${i + 1}. ${r.title} (${r.type})`, `   ${r.url}`, ...(r.snippet ? [`   ${r.snippet}`] : [])));

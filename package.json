@@ -1,6 +1,6 @@
 {
   "name": "start-with-identity-mcp-server",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
   "type": "module",
   "description": "Public, read-only MCP server for Start with Identity: identity glossary, standards, CVEs, breaches, vendors and news with citable URLs.",
