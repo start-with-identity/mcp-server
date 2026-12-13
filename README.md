@@ -20,6 +20,9 @@ where it came from and you can read the full page.
 "Add MCP server" or "Add custom connector" screen, choose HTTP, leave authentication empty.
 No account, no API key, nothing to install.
 
+**What it does not do:** it never writes anything, needs no account, and stores no prompts,
+tool arguments or user data. It returns short excerpts with links, not full pages.
+
 ## Try it on Glama
 
 The server is listed on [Glama](https://glama.ai/mcp/servers/start-with-identity/mcp-server).
@@ -138,4 +141,10 @@ community@startwithidentity.com. Corrections are welcome and credited.
 ## License
 
 Code: MIT (see [LICENSE](LICENSE)). Content returned by the server: Start with Identity
-terms of use.
+terms of use (see [NOTICE.md](NOTICE.md)).
+
+## More from Start with Identity
+
+- [awesome-identity](https://github.com/start-with-identity/awesome-identity): curated, vendor-neutral list of identity and access management resources
+- [iam-interview-questions](https://github.com/start-with-identity/iam-interview-questions): IAM interview questions with answers, junior to architect
+- [This Week in Identity](https://startwithidentity.com/newsletter/): weekly newsletter

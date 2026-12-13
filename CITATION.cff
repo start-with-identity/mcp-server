@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this server or its answers in research, please cite it as below."
+title: "Start with Identity MCP server"
+abstract: "Free, read-only Model Context Protocol server for identity and access management knowledge (glossary, standards, identity CVEs, identity breaches, vendor profiles, news) with citable source URLs."
+type: software
+authors:
+  - name: "Start with Identity"
+    website: "https://startwithidentity.com"
+repository-code: "https://github.com/start-with-identity/mcp-server"
+url: "https://startwithidentity.com/mcp-server/"
+license: MIT
+version: "1.0.1"
+date-released: "2026-12-12"
+keywords:
+  - model-context-protocol
+  - identity-and-access-management
+  - iam
+  - authentication
+  - authorization
