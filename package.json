@@ -6,10 +6,17 @@
   "description": "Public, read-only MCP server for Start with Identity: identity glossary, standards, CVEs, breaches, vendors and news with citable URLs.",
   "license": "MIT",
   "scripts": {
+    "start": "node src/stdio.js",
     "dev": "wrangler dev",
     "deploy": "wrangler deploy"
   },
   "devDependencies": {
     "wrangler": "^4"
+  },
+  "bin": {
+    "start-with-identity-mcp": "src/stdio.js"
+  },
+  "engines": {
+    "node": ">=18"
   }
 }

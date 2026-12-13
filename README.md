@@ -119,6 +119,30 @@ npm run deploy   # to your Cloudflare account
 
 Answers from a self-hosted copy still cite and link startwithidentity.com.
 
+
+### Run it locally over stdio
+
+For clients that start servers as a local process instead of connecting to a URL. Same tools
+and data as the hosted endpoint. Needs Node 18+ and outbound HTTPS; no packages to install.
+
+```bash
+git clone https://github.com/start-with-identity/mcp-server && cd mcp-server
+node src/stdio.js
+```
+
+Client config:
+
+```json
+{ "mcpServers": { "start-with-identity": { "command": "node", "args": ["/path/to/mcp-server/src/stdio.js"] } } }
+```
+
+Or with Docker:
+
+```bash
+docker build -t start-with-identity-mcp .
+docker run -i --rm start-with-identity-mcp
+```
+
 ## Code layout
 
 | File | Purpose |
@@ -128,6 +152,8 @@ Answers from a self-hosted copy still cite and link startwithidentity.com.
 | `src/search.js` | Search scoring shared with the site search endpoint |
 | `src/agent.js` | Shared constants and Markdown helpers |
 | `src/worker.js` | Self-hosting wrapper for Cloudflare Workers |
+| `src/stdio.js` | stdio transport for local clients and Docker (no dependencies) |
+| `Dockerfile` | Container that runs the stdio transport |
 | `server.json` | Official MCP Registry entry |
 
 The source of truth lives in the Start with Identity site repository; this repository is
